@@ -208,10 +208,18 @@ Robot platformer
 PC
 https://github.com/Gleb-Omelnitskji11/Platformer
 ![PlatformerGameplay.gif](PetProjects/PlatformerGameplay.gif)
-* Character part collision system
-* 3 types of character interaction
-* cinematic camera
+* Character parts collision system
+* Cinematic camera
 * LOD system
+
+Tanks2d
+WebGl
+https://github.com/Gleb-Omelnitskji11/Vehicles2d
+https://glebomel.itch.io/testtanks2d
+![Tanks2d.jpg](PetProjects/Tanks2d.jpg)
+* Bots movement
+* Different types of enemies
+* Save system
 
 Football
 PC
